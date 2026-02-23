@@ -92,4 +92,5 @@ Works on low-end CPUs (no GPU required)
 5.UI feedback overlay
 
 Author
+
 Ayush, AI/ML enthusiast.
